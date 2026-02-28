@@ -19,5 +19,4 @@ jobs:
           cache: true
 
       - name: Test
-        working-directory: ./go-loglint
         run: go test ./...
